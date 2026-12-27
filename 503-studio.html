@@ -238,7 +238,7 @@ header #plan31{grid-area:3/1/4/2}header #ref{grid-area:3/4/4/5;display:block;fon
 #menu40 small{display:block;font-size:12px;color:#b6cccd}#menu40 #reset40{font-size:12px;border:none;color:#e9cb9e;padding:4px;background:none}
 #menu40 #actions40 button{flex:1;padding:7px 0}#menu40 #close40{border:none;background:none;padding:3px 7px}
 #menu40 #tail40{margin:0;justify-content:space-between}#menu40 #screen40{color:#95dfcf}
-@media(max-width:650px){#sw40{top:6px;left:6px;padding:5px 9px;font-size:12px}#menu40{padding:10px}#menu40 div{margin-bottom:6px}#menu40 #colors40{gap:5px}}
+.choice45{display:flex;gap:6px}.choice45 button{flex:1 1 0;padding:9px 1px;font-size:14px;min-width:0}.choice45 button.active{background:#24453f;color:#9decd7;border-color:#76c5b1}.cove45,.glass45{margin:0 0 15px}.help45{display:block;color:#aec1c5;margin:7px 0;font-size:12px}.cove45 h3,.glass45 h3{margin:10px 0}@media(max-width:650px){#sw40{top:6px;left:6px;padding:5px 9px;font-size:12px}#menu40{padding:10px}#menu40 div{margin-bottom:6px}#menu40 #colors40{gap:5px}}
 </style><main><header><h1><a href="index.html" style="color:inherit;text-decoration:none" title="返回影片與 3D 首頁"><b>‹ 首頁</b>副審計長辦公室</a></h1><nav id="nav"><button>室內設計</button><button>空間模型</button><button>仰看樑底</button><button>照片比對</button><button>天花反射圖</button></nav><button id="walk27">第一人稱漫遊</button><button id="tour17" hidden>簡報</button><button id="plan31">平面圖</button><div class="files15"><button id="allSave">匯出方案</button><button id="allLoad">匯入方案</button></div><button id="ref">局部原圖 ↗</button></header><output id="notice15" role="status"></output>
 <section><div id="stage"><button id="fold28" aria-controls="side" aria-expanded="true" title="收合面板" aria-label="收合面板"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M16 4v16M8 9l3 3-3 3"/></svg></button><div id="viewer"><canvas id="cv"></canvas><img id="orig" hidden alt="現場照片"><div id="split" hidden></div></div><div id="drawing" hidden></div>
 <div class="tools" id="tools"><button id="plus" title="放大">＋</button><button id="minus" title="縮小">−</button><button id="home">重設</button><button id="flat">正上方</button><button id="turn">轉向 90°</button></div></div>
@@ -266,14 +266,14 @@ header #plan31{grid-area:3/1/4/2}header #ref{grid-area:3/4/4/5;display:block;fon
 <div id="extra26"><div id="meet26" class="box26" hidden><div class="head26">六人會議桌　200 × 90 cm</div><input type="checkbox" id="pulled26" hidden><div class="grid26"><button id="tuck26">收椅</button><button id="pull26">拉出使用</button></div><p id="gap26" class="note26"></p></div><div id="storage26" hidden></div><details class="minor31"><summary>視角說明</summary><p id="note26" class="note26"></p></details></div><details class="minor31"><summary>顯示選項</summary><div id="settings26"></div></details><div hidden><h3>現場比較</h3><div class="v15" style="margin-bottom:6px"><button id="monitor16">官網螢幕</button><button id="align16">玻璃齊牆</button></div><div class="v15"><button id="newView0">角落半窗</button><button id="newView1">霧玻檯面</button><button id="newView2">電視矮櫃</button><button id="newView3">名牌背面</button><button id="newView4">主管桌內側</button><button id="newView5">書法打光</button></div><label><input type="checkbox" id="seal" checked>封閉右側半窗</label><label><input type="checkbox" checked id="slideTV">電視顯示簡報</label><label><input type="checkbox" id="quality">高畫質（較慢）</label><p class="lite">半窗指盆栽右側、柱子與側牆之間的窗格。書法投射燈亮度請到「燈光」調整。</p><p class="lite">滾輪縮放，重選視角可復位。點擊電腦螢幕可另開官網。畫面為<a href="https://www.audit.gov.tw/" style="color:#99dacb" target="_blank" rel="noopener">審計部首頁</a>截圖。</p><h3>入口視距</h3><div class="row groupnav"><button id="wideEntry">門內全景</button><button id="farther">前廳望入</button></div></div><div id="walk26" hidden><h3>辦公室入口視距</h3><input id="walk" type="range" min="0" max="100" value="0" style="width:100%" aria-label="後退距離"><p class=lite>往右退入前廳，櫃體會自然遮擋部分視野。</p></div><div id="angles" style="display:grid;grid-template-columns:1fr 1fr;gap:5px"><button>前廳望入</button><button>回望入口</button><button>窗邊長廊</button><button>斜看雙樑</button><button>主管座位</button><button>會議桌</button><button>接待區</button><button>沙發望窗</button><button >櫃牆正面</button><button>格柵仰視</button><button>開放櫃細節</button><button>低櫃細節</button><button>休息室隱形門</button><button>會議區仰視</button><button >玻璃與包柱櫃</button><button>窗邊植栽</button><button>行書正面</button><button>桌下三層櫃</button><button >門內全景</button><button>主桌斜側</button><button>玻璃茶几</button><button>桌上名牌</button><button>主桌近景</button><button>角落半窗</button><button>霧玻檯面</button><button>電視矮櫃</button><button>名牌背面</button><button>主管桌內側</button><button>官網螢幕</button><button>玻璃齊牆</button><button class="active">入口全景</button><button >等候沙發</button><button >茶水櫃</button><button >秘書桌</button><button >單人床</button><button >高櫃與暗門</button><button >盥洗室</button><button >床頭櫃</button><button >會議區全景</button><button >會議俯視</button><button >辦公全景</button><button >雙開大門</button></div>
 <p class="lite">拖曳可環視，再點選視角即可復位。</p><label id="fitLabel"><input type="checkbox" id="fitToggle" checked>顯示設計圖家具</label>
 </div>
-<div id="group2" class="pane" hidden><h3>505　秘書室</h3><p>三排線燈 <b id="officeVal"></b></p><input aria-label="秘書室線燈" type="range" id="office29"  min="0" max="100" value="85" style="width:100%"><span hidden id="teaVal"></span><input hidden type="range" id="tea29" value="0"><div class="row groupnav"><button onclick="face(30)">入口全景</button><button onclick="face(32)">茶水櫃</button><button onclick="face(42)">仰看線燈</button></div><hr><h3>503　櫃體照明</h3><div id="light26"></div><h3>書法投射燈</h3><div class="row"><button id="spotLook">查看書法</button><span id="spotVal">80%</span></div><input type="range" id="spot" aria-label="書法投射燈" min="0" max="100" value="80" style="width:100%"><h3>天花與工作燈</h3><p class=lite>503 包板約 262 cm，主燈槽下緣與樑底齊平，約 229 cm。燈槽連續至橫樑，入口側收齊櫃頂封板。</p><div class=row style="margin:12px 0"><button id=straight class=active>四條直線</button><button id=loops>三個方框</button></div><div class=row><button id=onoff class=active>燈光開啟</button><button id=defaultLight>建議設定</button></div>
+<div id="group2" class="pane" hidden><div class="cove45"><h3>503　間接照明</h3><div class="choice45"><button data-cove="4">四條</button><button data-cove="5">五條</button><button data-cove="3">三個方框</button></div><small class="help45"></small></div><h3>505　秘書室</h3><p>三排線燈 <b id="officeVal"></b></p><input aria-label="秘書室線燈" type="range" id="office29"  min="0" max="100" value="85" style="width:100%"><span hidden id="teaVal"></span><input hidden type="range" id="tea29" value="0"><div class="row groupnav"><button onclick="face(30)">入口全景</button><button onclick="face(32)">茶水櫃</button><button onclick="face(42)">仰看線燈</button></div><hr><h3>503　櫃體照明</h3><div id="light26"></div><h3>書法投射燈</h3><div class="row"><button id="spotLook">查看書法</button><span id="spotVal">80%</span></div><input type="range" id="spot" aria-label="書法投射燈" min="0" max="100" value="80" style="width:100%"><h3>天花與工作燈</h3><p class=lite>503 包板約 262 cm，主燈槽下緣與樑底齊平，約 229 cm。直線燈槽接至橫樑，三框避開包柱櫃。</p><div class=row><button id=onoff class=active>燈光開啟</button><button id=defaultLight>建議設定</button></div>
 <p>主區　間接照明　<b id=aVal></b></p><input type=range style="width:100%" id=power min=0 max=100 value=90 aria-label="主區亮度">
 <p>窗側　燈槽與走道燈　<b id=bVal></b></p><input type=range style="width:100%" id=windowPower min=0 max=100 value=65 aria-label="窗側亮度">
 <p>桌面與接待燈　<b id=tVal></b></p><input type=range style="width:100%" id=taskLight min=0 max=100 value=85 aria-label="工作燈亮度"><label>色溫 <select style="font:inherit;padding:5px" id=kelvin><option value="1">3000 K 暖白</option><option value=".58" selected>3500 K 柔白</option><option value=".12">4000 K 自然白</option></select></label>
 <button class=wide id=rcp>查看燈槽位置 ↗</button>
 <p class=lite>桌側直下光補工作照明，線型燈藏於樑側向上照。亮度為相對設定，效果圖未計算實際照度。</p>
 <button class="wide" id="toWall">查看櫃牆</button></div>
-<div id="group3" class="pane" hidden><div id="sky26"></div><h3>日照與遮陽</h3><div id="weather"><div class="row" style="margin:10px 0 6px"><button class=active data-s="sunny">晴天</button><button data-s="cloud">陰天</button><button data-s="night">夜晚</button></div>
+<div id="group3" class="pane" hidden><div class="glass45"><h3>會議區與辦公區隔間</h3><div class="choice45"><button data-pane45="0">霧面不透明</button><button data-pane45="1">透明玻璃</button></div></div><div id="sky26"></div><h3>日照與遮陽</h3><div id="weather"><div class="row" style="margin:10px 0 6px"><button class=active data-s="sunny">晴天</button><button data-s="cloud">陰天</button><button data-s="night">夜晚</button></div>
 <div class="row">會議捲簾 <input aria-label="會議捲簾下降" id="shadeL" type="range" value="47" style="width:48%"><span id="lNum">47%</span></div>
 <div class="row">辦公捲簾 <input aria-label="辦公捲簾下降" id="shadeR" type="range" value="28" style="width:48%"><span id="rNum">28%</span></div>
 <p class="lite">百分比為捲簾下降幅度。晴天光影依假設角度示意。</p></div>
@@ -299,10 +299,10 @@ header #plan31{grid-area:3/1/4/2}header #ref{grid-area:3/4/4/5;display:block;fon
 <button id="restore" class=wide>還原示意稿</button>
 <p class=lite>照片依原比例放入框中，只在本機預覽。重新開啟網頁會還原示意稿。</p></div></div><div id="normal">
 <small id="tag">01　/　空間模型</small><h2 id="heading">從入口望向窗帶</h2>
-<details id="areas28"><summary>檢視範圍</summary><div id="zone27"><button data-area="0">全室</button><button data-area="1">辦公與會議</button><button data-area="2">秘書室</button><button data-area="3">休息與衛浴</button></div></details><button class="wide" id="mag27" hidden>放大反射圖</button><details id="structure28"><summary>牆面、樑柱與管線</summary><div id="settings"><label id="ghostLabel28"><input type="checkbox" id="ghost28" checked>透視牆面　80%　靠近 25%</label><label><input type=checkbox id="highlight">俯視時區分柱、樑顏色</label><label><input type=checkbox id="beamsOn" checked>顯示樑與頂燈</label><label><input type=checkbox id="clip">剖低近側牆面</label><label><input type=checkbox id="only">只看柱、樑、窗</label><label><input type=checkbox id="pipes">局部明管示意</label></div>
+<div class="cove45"><h3>503　間接照明</h3><div class="choice45"><button data-cove="4">四條</button><button data-cove="5">五條</button><button data-cove="3">三個方框</button></div><small class="help45"></small></div><div class="glass45"><h3>會議區與辦公區隔間</h3><div class="choice45"><button data-pane45="0">霧面不透明</button><button data-pane45="1">透明玻璃</button></div></div><details id="areas28"><summary>檢視範圍</summary><div id="zone27"><button data-area="0">全室</button><button data-area="1">辦公與會議</button><button data-area="2">秘書室</button><button data-area="3">休息與衛浴</button></div></details><button class="wide" id="mag27" hidden>放大反射圖</button><details id="structure28"><summary>牆面、樑柱與管線</summary><div id="settings"><label id="ghostLabel28"><input type="checkbox" id="ghost28" checked>透視牆面　80%　靠近 25%</label><label><input type=checkbox id="highlight">俯視時區分柱、樑顏色</label><label><input type=checkbox id="beamsOn" checked>顯示樑與頂燈</label><label><input type=checkbox id="clip">剖低近側牆面</label><label><input type=checkbox id="only">只看柱、樑、窗</label><label><input type=checkbox id="pipes">局部明管示意</label></div>
 <label><input type=checkbox id="more" checked>含 505 秘書室、506 休息室、507 盥洗室</label></details>
 <hr>
-<div class=key><span><i style="background:#ce8841"></i>柱</span><span><i style="background:#318881"></i>樑</span><span><i style="background:#95c5db"></i>窗</span></div>
+<div class=key><span><i style="background:#da964f"></i>柱</span><span><i style="background:#318881"></i>樑</span><span><i style="background:#95c5db"></i>窗</span></div>
 <p id="explain"></p><details id="short28"><summary>現場照片索引</summary><div id="jump"><button class=wide data-i="10">11　入口雙開門</button><button class=wide data-i="13">14　休息室回望</button><button class=wide data-i="15">16　盆栽旁半窗</button><button class=wide data-i="0">01　入口看向窗帶</button><button class=wide data-i="2">03　窗邊看兩個門洞</button><button class=wide data-i="6">07　跨半高牆看向 506</button></div></details>
 <button class=wide id="savePlan" hidden>下載反射圖 SVG</button>
 </div>
@@ -312,7 +312,7 @@ header #plan31{grid-area:3/1/4/2}header #ref{grid-area:3/4/4/5;display:block;fon
 <input type=range min=0 max=100 value=46 id=slide aria-label="照片所佔寬度">
 <div id="map"></div><p id="description"></p>
 <p class=lite>滑動分界線對照。箭頭是推算的攝影方向，新增照片依門洞與窗柱推估方位，模型為設計示意，未做透視校正。</p></div>
-<details><summary>空間與材質說明</summary><div class="note">依照片與平面圖重建，尺寸待複測。<br>盥洗室採地磚，其餘空間鋪地毯。沙發背牆以矽酸鈣板封平。秘書室平頂包樑，矮櫃檯面約 108 cm，噴砂玻璃至樑底。櫃牆約 2.20 m，休息室為無把手暗門。窗側格柵方向可調，底高暫定 239 cm。主空間保留裸頂。</div></details>
+<details><summary>空間與材質說明</summary><div class="note">依照片與平面圖重建，尺寸待複測。<br>盥洗室採地磚，其餘空間鋪地毯。沙發背牆以矽酸鈣板封平。秘書室平頂包樑，矮櫃檯面約 108 cm，噴砂玻璃至樑底。櫃牆約 2.20 m，休息室為無把手暗門。窗側格柵方向可調，底高暫定 239 cm。主區管線下方包板，保留樑底。</div></details>
 <button class="wide" id="mobileRef28">查看局部平面圖 ↗</button><details><summary>建模依據與限制</summary><p class=lite>以 7′–8′ 柱距 5.90 m、B′–C′ 柱距 7.55 m 為水平基準。窗間距約 2.95 m。由窗角、樑底、門洞及柱腳推估視角。樓板下約 2.92 m，主樑下約 2.29 m。503 管線包板暫估 2.62 m，燈槽底與相鄰樑底齊平。以上均非現場量測。</p><p class=lite>房號用於對照圖面。505、506 的家具依平面圖及討論配置。504 不在本次範圍。507 的衛浴配置為示意。明管僅為可見片段的位置示意。無法確認隱蔽結構及管線，請勿以此定位施工。</p></details>
 </aside></section>
 <footer><span id="hint">拖曳旋轉　·　滾輪縮放　·　右鍵拖曳平移</span><span>05F　/　現況推估　·　非施工圖</span></footer><div id="demoBar" hidden><progress id="demoProgress" max="132000" value="0"></progress><div class="narr17"><strong id="step17"></strong><div id="story17"></div></div><div class="keys17"><button id="option17" hidden>比較封牆</button><span id="demoTime">2:12</span><button id="prev17">← 上一幕</button><button id="play17">暫停</button><button id="next17">下一幕 →</button><button id="exit17" title="Esc">退出</button></div></div></main>
@@ -352,7 +352,7 @@ function ink(pz,py,img,b){
 }
 const cams=[[9.7877,1.5464,10.5083,-21.8065,-7.8418,1.1102,801.6085],[9.6846,1.4911,0.5761,224.8763,-6.9759,-1.8363,801.6085],[8.8779,1.6358,1.2468,195.5049,-5.709,-0.1238,801.6085],[9.4388,1.5145,1.3096,-97.0869,-6.4822,-1.7796,801.6085],[3.127,1.6214,0.7976,141.6095,-3.9701,-0.0929,801.6085],[0.4495,1.6681,1.4585,90.0743,-11.9333,0.719,801.6085],[4.1532,1.5628,1.4838,176.6587,-4.1133,-1.2221,801.6085],[4.1127,1.5277,9.5096,41.2633,-5.0882,-2.962,801.6085],[9.7574,1.5693,17.0272,1.0477,-6.9141,1.7621,801.6085],[10.9808,1.5598,16.542,-35.3711,-6.4398,1.129,801.6085]];
 const rows29=[11.61,13.84,16.12];const H=2.92, B=2.95,C=10.5,D=17.15, L=3.35,R=10.25, P=5.90, Q=8.85, tail=6.30;
-const scheme41={"paint40":{"1":"898784","3":"898784","5":"898784","7":"898784","8":"ffffff","9":"898784","13":"e3e0d7","14":"e3e0d7","17":"e6dfd2","20":"e6dfd2","24":"e6dfd2","54":"e3e0d7","82":"e3e0d7","84":"e3e0d7","86":"e6dfd2","88":"faf9f5","92":"e6dfd2","121":"e6dfd2","122":"e6dfd2","129":"898784","130":"898784","131":"898784","132":"898784","133":"898784","134":"898784","135":"898784","136":"898784","137":"898784","140":"898784","141":"898784","142":"898784","143":"898784","144":"898784","145":"898784","146":"898784","147":"898784","148":"898784","151":"898784","152":"898784","153":"898784","154":"898784","155":"898784","156":"898784","157":"898784","158":"898784","159":"898784","162":"898784","163":"898784","164":"898784","165":"898784","166":"898784","167":"898784","168":"898784","169":"898784","170":"898784","184":"898784","185":"898784","186":"898784","187":"898784","188":"898784","189":"898784","190":"898784","191":"898784","192":"898784","195":"191a1c","198":"57595b","227":"191a1c","228":"191a1c","229":"191a1c","230":"191a1c","231":"191a1c","232":"191a1c","233":"191a1c","234":"191a1c","235":"191a1c","236":"191a1c","237":"191a1c","238":"191a1c","239":"191a1c","240":"191a1c","241":"191a1c","242":"191a1c","243":"191a1c","244":"191a1c","245":"191a1c","246":"191a1c","247":"191a1c","248":"191a1c","249":"191a1c","250":"191a1c","251":"191a1c","252":"191a1c","253":"191a1c","254":"191a1c","255":"191a1c","256":"191a1c","257":"191a1c","258":"191a1c","259":"191a1c","260":"191a1c","261":"191a1c","262":"191a1c","263":"191a1c","264":"191a1c","265":"191a1c","266":"191a1c","267":"191a1c","268":"191a1c","269":"191a1c","270":"191a1c","271":"191a1c","272":"191a1c","273":"191a1c","274":"191a1c","275":"191a1c","276":"191a1c","277":"191a1c","278":"191a1c","279":"191a1c","280":"191a1c","281":"191a1c","282":"191a1c","283":"191a1c","284":"191a1c","285":"191a1c","286":"191a1c","287":"191a1c","288":"191a1c","289":"191a1c","290":"191a1c","291":"191a1c","292":"191a1c","293":"191a1c","294":"191a1c","295":"191a1c","296":"191a1c","356":"e6dfd2","357":"313437","359":"313437","361":"313437","363":"313437","365":"313437","367":"e3e0d7","386":"191a1c","387":"191a1c","388":"191a1c","389":"191a1c","390":"191a1c","391":"191a1c","392":"191a1c","393":"191a1c","402":"494746","403":"494746","404":"494746","405":"494746","406":"494746","407":"494746","408":"494746","409":"1b120e","410":"1b120e","411":"1b120e","412":"1b120e","413":"494746","414":"494746","415":"494746","416":"494746","417":"494746","418":"1b120e","419":"494746","420":"1b120e","421":"1b120e","422":"1b120e","423":"1b120e","426":"3d3a38","432":"3d3a38","435":"3d3a38","438":"3d3a38","441":"3d3a38","444":"3d3a38","447":"3d3a38","450":"3d3a38","453":"3d3a38","456":"3d3a38","459":"3d3a38","462":"3d3a38","465":"3d3a38","468":"3d3a38","470":"3d3a38","474":"3d3a38","476":"3d3a38","477":"3d3a38","479":"3d3a38","481":"3d3a38","482":"3d3a38","486":"3d3a38","488":"3d3a38","490":"3d3a38","491":"3d3a38","542":"3d3a38","544":"3d3a38","546":"3d3a38","548":"3d3a38","550":"3d3a38","552":"3d3a38","554":"3d3a38","555":"3d3a38","606":"3d3a38","608":"3d3a38","610":"3d3a38","611":"3d3a38","614":"3d3a38","616":"3d3a38","618":"3d3a38","622":"e9eff2","623":"3d3a38","624":"3d3a38","625":"3d3a38","626":"3d3a38","628":"3d3a38","631":"494746","632":"494746","633":"494746","634":"494746","635":"494746","636":"494746","637":"494746","638":"494746","639":"494746","640":"494746","641":"494746","642":"494746","643":"494746","644":"494746","645":"494746","646":"494746","647":"494746","648":"494746","649":"494746","650":"494746","651":"494746","652":"494746","654":"191a1c","655":"191a1c","656":"191a1c","657":"191a1c","659":"191a1c","661":"191a1c","662":"191a1c","663":"191a1c","664":"191a1c","666":"191a1c","668":"e6dfd2","679":"e6dfd2","680":"191a1c","681":"191a1c","682":"191a1c","683":"191a1c","684":"191a1c","685":"191a1c","686":"191a1c","687":"191a1c","688":"191a1c","689":"191a1c","690":"faf9f5","692":"313437","693":"313437","694":"313437","695":"313437","696":"313437","697":"313437","698":"313437","699":"313437","700":"313437","701":"313437","743":"898784","978":"3d3a38","996":"eeeae1","997":"313437","998":"eeeae1","999":"313437","1000":"313437","1003":"eeeae1","1004":"eeeae1","1005":"eeeae1","1006":"eeeae1","1007":"faf9f5","1008":"faf9f5","1009":"faf9f5","1010":"faf9f5","1011":"faf9f5","1012":"faf9f5","1013":"faf9f5","1014":"faf9f5","1023":"191a1c","1024":"191a1c","1025":"191a1c","1026":"313437","1029":"eeeae1","1030":"313437","1034":"e6dfd2","1035":"e6dfd2","1038":"313437","1039":"313437","1040":"313437","1041":"313437","1042":"313437","1043":"313437","1044":"313437","1045":"313437","1046":"313437","1048":"eeeae1","1051":"eeeae1","1052":"eeeae1","1055":"eeeae1","1056":"eeeae1","1057":"eeeae1","1058":"eeeae1","1059":"e6dfd2","1060":"eeeae1","1064":"898784","1065":"898784","1066":"898784","1069":"e6dfd2","1070":"e6dfd2","1071":"e6dfd2","1072":"e6dfd2","1075":"c6b6a1","1076":"c6b6a1","1078":"e6dfd2","1079":"e6dfd2","1080":"c6b6a1","1082":"c6b6a1","1083":"e6dfd2","1084":"c6b6a1","1085":"c6b6a1","1086":"c6b6a1","1090":"e6dfd2","1097":"faf9f5","1099":"b1b7b6","1100":"b1b7b6","1101":"b1b7b6","1102":"b1b7b6","1115":"313437","1116":"fcfdff","1117":"faf9f5","1118":"b1b7b6","1119":"b1b7b6","1120":"313437","1287":"898784","1288":"898784","1289":"898784","1290":"898784","1291":"898784","1292":"898784","1293":"898784","1294":"898784","1295":"898784","1296":"898784","1297":"898784","1298":"898784","1299":"898784","1300":"898784","1301":"898784","1302":"898784","1303":"898784","1304":"898784","1305":"898784","1312":"898784","1313":"898784","1314":"898784","1315":"898784","1316":"898784","1317":"898784","1318":"898784","1319":"898784","1320":"898784","1321":"898784","1322":"898784","1323":"898784","1324":"898784","1325":"898784","1326":"898784","1327":"898784","1328":"898784","1329":"898784","1330":"898784","1334":"898784","1335":"898784","1336":"898784","1337":"898784","1338":"898784","1339":"898784","1340":"898784","1341":"898784","1342":"898784","1343":"898784","1344":"898784","1345":"898784","1346":"898784","1347":"898784","1348":"898784","1349":"898784","1350":"898784","1351":"898784","1352":"898784","1355":"e1e5e4","1358":"e1e5e4","1361":"e1e5e4","50002":"313437","50004":"313437","50006":"313437"},"version":2,"room":"503","controls":{"gentle32":false,"office29":85,"tea29":0,"ghost28":true,"pulled26":false,"books":true,"fitToggle":true,"slatSwitch":true,"highlight":false,"beamsOn":true,"clip":false,"only":false,"pipes":false,"more":true,"seal":true,"slideTV":true,"quality":false,"bookPower":65,"walk":0,"power":90,"windowPower":65,"taskLight":85,"shadeL":47,"shadeR":28,"slide":42,"spot":80,"door":"closed","kelvin":".58","meetDir":"along","passDir":"along"},"colors":{"version":1,"decor":["0a0705","242224","1e1410","302908","211f20","afa99e","504541","403733","c6dae0","403733","432e24","e3e0d7"],"opacity":31,"rug":"#89857e","palette":0,"seats":["#19191b","#222224","#222224","#c8bcaa"]},"mode":0,"index":13,"angle":40,"cam":[5.55,1.42,8.55,-119.40001281738282,-18.066669921875008,0,0],"zoom":3.857425530696976,"dx":0,"dy":0,"sky":"sunny","enabled":true,"loopMode":false,"panel":1,"art":null};
+const scheme41={"paint40":{"1":"898784","3":"898784","5":"898784","7":"898784","8":"ffffff","9":"898784","13":"e3e0d7","14":"e3e0d7","17":"e6dfd2","20":"e6dfd2","24":"e6dfd2","54":"e3e0d7","82":"e3e0d7","84":"e3e0d7","86":"e6dfd2","88":"faf9f5","92":"e6dfd2","121":"e6dfd2","122":"e6dfd2","129":"898784","130":"898784","131":"898784","132":"898784","133":"898784","134":"898784","135":"898784","136":"898784","137":"898784","140":"898784","141":"898784","142":"898784","143":"898784","144":"898784","145":"898784","146":"898784","147":"898784","148":"898784","151":"898784","152":"898784","153":"898784","154":"898784","155":"898784","156":"898784","157":"898784","158":"898784","159":"898784","162":"898784","163":"898784","164":"898784","165":"898784","166":"898784","167":"898784","168":"898784","169":"898784","170":"898784","184":"898784","185":"898784","186":"898784","187":"898784","188":"898784","189":"898784","190":"898784","191":"898784","192":"898784","195":"191a1c","198":"57595b","227":"191a1c","228":"191a1c","229":"191a1c","230":"191a1c","231":"191a1c","232":"191a1c","233":"191a1c","234":"191a1c","235":"191a1c","236":"191a1c","237":"191a1c","238":"191a1c","239":"191a1c","240":"191a1c","241":"191a1c","242":"191a1c","243":"191a1c","244":"191a1c","245":"191a1c","246":"191a1c","247":"191a1c","248":"191a1c","249":"191a1c","250":"191a1c","251":"191a1c","252":"191a1c","253":"191a1c","254":"191a1c","255":"191a1c","256":"191a1c","257":"191a1c","258":"191a1c","259":"191a1c","260":"191a1c","261":"191a1c","262":"191a1c","263":"191a1c","264":"191a1c","265":"191a1c","266":"191a1c","267":"191a1c","268":"191a1c","269":"191a1c","270":"191a1c","271":"191a1c","272":"191a1c","273":"191a1c","274":"191a1c","275":"191a1c","276":"191a1c","277":"191a1c","278":"191a1c","279":"191a1c","280":"191a1c","281":"191a1c","282":"191a1c","283":"191a1c","284":"191a1c","285":"191a1c","286":"191a1c","287":"191a1c","288":"191a1c","289":"191a1c","290":"191a1c","291":"191a1c","292":"191a1c","293":"191a1c","294":"191a1c","295":"191a1c","296":"191a1c","356":"e6dfd2","357":"313437","359":"313437","361":"313437","363":"313437","365":"313437","367":"e3e0d7","386":"191a1c","387":"191a1c","388":"191a1c","389":"191a1c","390":"191a1c","391":"191a1c","392":"191a1c","393":"191a1c","402":"494746","403":"494746","404":"494746","405":"494746","406":"494746","407":"494746","408":"494746","409":"1b120e","410":"1b120e","411":"1b120e","412":"1b120e","413":"494746","414":"494746","415":"494746","416":"494746","417":"494746","418":"1b120e","419":"494746","420":"1b120e","421":"1b120e","422":"1b120e","423":"1b120e","426":"3d3a38","432":"3d3a38","435":"3d3a38","438":"3d3a38","441":"3d3a38","444":"3d3a38","447":"3d3a38","450":"3d3a38","453":"3d3a38","456":"3d3a38","459":"3d3a38","462":"3d3a38","465":"3d3a38","468":"3d3a38","470":"3d3a38","474":"3d3a38","476":"3d3a38","477":"3d3a38","479":"3d3a38","481":"3d3a38","482":"3d3a38","485":"3d3a38","486":"3d3a38","488":"3d3a38","490":"3d3a38","491":"3d3a38","542":"3d3a38","544":"3d3a38","546":"3d3a38","548":"3d3a38","550":"3d3a38","552":"3d3a38","554":"3d3a38","555":"3d3a38","606":"3d3a38","608":"3d3a38","610":"3d3a38","611":"3d3a38","614":"3d3a38","616":"3d3a38","618":"3d3a38","622":"e9eff2","623":"3d3a38","624":"3d3a38","625":"3d3a38","626":"3d3a38","628":"3d3a38","631":"494746","632":"494746","633":"494746","634":"494746","635":"494746","636":"494746","637":"494746","638":"494746","639":"494746","640":"494746","641":"494746","642":"494746","643":"494746","644":"494746","645":"494746","646":"494746","647":"494746","648":"494746","649":"494746","650":"494746","651":"494746","652":"494746","654":"191a1c","655":"191a1c","656":"191a1c","657":"191a1c","659":"191a1c","661":"191a1c","662":"191a1c","663":"191a1c","664":"191a1c","666":"191a1c","668":"e6dfd2","679":"e6dfd2","680":"191a1c","681":"191a1c","682":"191a1c","683":"191a1c","684":"191a1c","685":"191a1c","686":"191a1c","687":"191a1c","688":"191a1c","689":"191a1c","690":"faf9f5","692":"313437","693":"313437","694":"313437","695":"313437","696":"313437","697":"313437","698":"313437","699":"313437","700":"313437","701":"313437","743":"898784","978":"3d3a38","996":"eeeae1","997":"313437","998":"eeeae1","999":"313437","1000":"313437","1003":"eeeae1","1004":"eeeae1","1005":"eeeae1","1006":"eeeae1","1007":"faf9f5","1008":"faf9f5","1009":"faf9f5","1010":"faf9f5","1011":"faf9f5","1012":"faf9f5","1013":"faf9f5","1014":"faf9f5","1023":"191a1c","1024":"191a1c","1025":"191a1c","1026":"313437","1029":"eeeae1","1030":"313437","1034":"e6dfd2","1035":"e6dfd2","1038":"313437","1039":"313437","1040":"313437","1041":"313437","1042":"313437","1043":"313437","1044":"313437","1045":"313437","1046":"313437","1048":"eeeae1","1051":"eeeae1","1052":"eeeae1","1055":"eeeae1","1056":"eeeae1","1057":"eeeae1","1058":"eeeae1","1059":"e6dfd2","1060":"eeeae1","1064":"898784","1065":"898784","1066":"898784","1069":"e6dfd2","1070":"e6dfd2","1071":"e6dfd2","1072":"e6dfd2","1075":"c6b6a1","1076":"c6b6a1","1078":"e6dfd2","1079":"e6dfd2","1080":"c6b6a1","1082":"c6b6a1","1083":"e6dfd2","1084":"c6b6a1","1085":"c6b6a1","1086":"c6b6a1","1090":"e6dfd2","1097":"faf9f5","1099":"b1b7b6","1100":"b1b7b6","1101":"b1b7b6","1102":"b1b7b6","1115":"313437","1116":"fcfdff","1117":"faf9f5","1118":"b1b7b6","1119":"b1b7b6","1120":"313437","1150":"f3f1e9","1152":"f3f1e9","1154":"f3f1e9","1287":"898784","1288":"898784","1289":"898784","1290":"898784","1291":"898784","1292":"898784","1293":"898784","1294":"898784","1295":"898784","1296":"898784","1297":"898784","1298":"898784","1299":"898784","1300":"898784","1301":"898784","1302":"898784","1303":"898784","1304":"898784","1305":"898784","1312":"898784","1313":"898784","1314":"898784","1315":"898784","1316":"898784","1317":"898784","1318":"898784","1319":"898784","1320":"898784","1321":"898784","1322":"898784","1323":"898784","1324":"898784","1325":"898784","1326":"898784","1327":"898784","1328":"898784","1329":"898784","1330":"898784","1334":"898784","1335":"898784","1336":"898784","1337":"898784","1338":"898784","1339":"898784","1340":"898784","1341":"898784","1342":"898784","1343":"898784","1344":"898784","1345":"898784","1346":"898784","1347":"898784","1348":"898784","1349":"898784","1350":"898784","1351":"898784","1352":"898784","1355":"e1e5e4","1358":"e1e5e4","1361":"e1e5e4","50002":"313437","50004":"313437","50006":"313437"},"version":2,"room":"503","controls":{"gentle32":false,"office29":85,"tea29":0,"ghost28":true,"pulled26":false,"books":true,"fitToggle":true,"slatSwitch":true,"highlight":false,"beamsOn":true,"clip":false,"only":false,"pipes":false,"more":true,"seal":true,"slideTV":true,"quality":false,"bookPower":65,"walk":0,"power":90,"windowPower":65,"taskLight":85,"shadeL":47,"shadeR":28,"slide":42,"spot":80,"door":"closed","kelvin":".58","meetDir":"along","passDir":"along"},"colors":{"version":1,"decor":["0a0705","242224","1e1410","302908","211f20","afa99e","504541","403733","c6dae0","403733","432e24","e3e0d7"],"opacity":31,"rug":"#89857e","palette":0,"seats":["#19191b","#222224","#222224","#c8bcaa"]},"mode":0,"index":13,"angle":40,"cam":[5.55,1.42,8.55,-119.40001281738282,-18.066669921875008,0,0],"zoom":3.857425530696976,"dx":0,"dy":0,"sky":"sunny","enabled":true,"loopMode":false,"panel":1,"art":null,"five45":false,"clear45":false};
 let paint40={...scheme41.paint40},history40=[],choice40=0,last40=null,walkPaint40=false
 const meta40=[],rgb40=s=>s.match(/../g).map(x=>parseInt(x,16)),valid40=s=>typeof s==='string'&&/^[0-9a-f]{6}$/i.test(s)
 const names40={shower40:'淋浴透明玻璃',wall:'牆面',paper:'壁紙',post:'柱面',beam:'樑面',lid:'天花板',floor:'地毯',tile26:'玄武岩地磚',ceramic:'瓷器',mirror32:'鏡面',slat:'木格柵',rail:'格柵骨架',channel:'燈槽',glass:'窗玻璃',window:'窗框',fabric:'捲簾',bar:'捲簾下桿',boxshade:'窗簾盒',doorGlass:'門窗玻璃',opaque32:'霧面玻璃',opal26:'噴砂玻璃',frost:'霧面玻璃',clearTop:'玻璃桌面',teaFrame:'茶几框架',sideStone:'邊桌檯面',sideFrame:'邊桌框架',desk:'主管桌',leather:'皮革',chair:'椅子',sofa:'沙發',table:'桌子',built26:'家具',linen26:'織物',portal:'入口木作',door:'門片',backing:'櫃背板',joinery:'櫃體木作',shelf:'層板',veneer:'木皮',base:'底座',lacquer:'櫃門',metal:'金屬',pedestal:'抽屜櫃',monitor:'螢幕外框',hallSign:'走廊門牌',titlePlate:'桌上名牌',backTitle:'桌上名牌',phone:'電話',lens:'燈面',led:'燈帶',task:'燈具',volume:'書本',spine:'書背',leaf:'植栽',pot:'花器',layout31:'秘書螢幕',auditScreen:'電腦螢幕',artwork:'書法底色',slideTV:'電視畫面',partition26:'隔間',woodframe:'畫框',mat:'裱框',bed:'床',cabinet:'櫃體',millwork:'木作',pipes:'管線',strip:'櫃燈',spotFace:'投射燈'}
@@ -362,7 +362,7 @@ function read40(obj){
  if(obj&&typeof obj==='object')for(let [k,v] of Object.entries(obj))if(/^[1-9]\d{0,5}$/.test(k)&&valid40(v))clean[k]=v
  return clean
 }
-try{let saved=localStorage.getItem('503-paint44');if(saved)paint40=read40(JSON.parse(saved))}catch{}
+try{let saved=localStorage.getItem('503-paint45');if(saved)paint40=read40(JSON.parse(saved))}catch{}
 let plant40=0,pot40=false
 function leafColor40(c,key,l){return paint40[key]?rgb40(paint40[key]).map(x=>Math.min(255,x*l)):c}
 const A=[],walls=[],posts=[],beams=[],bays=[],slabs=[];
@@ -446,18 +446,63 @@ for(let z of [.51,1.89])block(2.40,2.65,z,.325,.27,.026,'788389','pipes')
 // 503 clear spans between transverse beam faces. The larger C pier and
 // full-height cabinet fascia stop the exposed run before the structural face.
 const head43=B+.20,foot43=C-.21,pier43=C-.40,fascia43=9.66
-const lamps=[
-[P-.20,head43,pier43,-1],[P+.20,head43,pier43,1],
-[Q-.185,head43,foot43,-1],[Q+.185,head43,foot43,1],
-[B-.20,.22,P-.22,-1],[B-.20,P+.22,Q-.22,-1],[B-.20,Q+.22,R-.051,-1]]
-lamps.forEach(([p,a,b,sign],i)=>{
-function piece(t,y,w,h,col,type){let u=p+sign*t-(sign<0?w:0)
-block(i<4?u:a,y,i<4?a:u,i<4?w:b-a,h,i<4?b-a:w,col,type,i<4?3:4)}
-const base=i<4?H-.63:H-.62
-piece(0,base,.142,.022,'d9d3c7','channel')
-piece(.125,base+.021,.017,.056,'e9e3d7','channel')
-piece(.062,base+.023,.028,.012,'fff2ce','led')
-})
+
+// Shared millwork footprints in metres, with butt joints at every return.
+// Preserve the saved scene indices for furniture and individual LED finishes.
+function coves45(loop,five,fit){
+ const T=.142,lip=.017,rows=[],end=fit?fascia43:foot43
+ function bar(id,vertical,p,sign,a,b,zone=3,cap=false,frame=false,notch=false){
+  let base=zone===4?2.30:2.29,slot=id
+  function put(offset,width,y,height,led,start=a,stop=b){
+   let u=p+sign*offset-(sign<0?width:0)
+   const r=vertical?[u,y,start,width,height,stop-start]:[start,y,u,stop-start,height,width]
+   rows.push([slot++,...r,led?'fff2ce':'f3f1e9',led?'led':'channel',zone])
+  }
+  put(notch?.02:0,T-(notch?.02:0),base,.022,false)
+  put(.125,lip,base+.022,.055,false,a+(cap?.125:0),b-(cap?.125:0))
+  put(.062,.028,base+.022,.012,true,a+(cap?.062:frame?-.052:0),b-(cap?.062:frame?-.052:0))
+ }
+ const ver=(id,p,s,stop=end)=>{
+  if(loop)bar(id,true,p,s,3.45+T,fascia43-T,3,false,true)
+  else if(id===100||id===103){
+   bar(id,true,p,s,3.445,stop)
+   bar(id===100?2010:2013,true,p,s,head43,3.445,3,false,false,true)
+  }else bar(id,true,p,s,head43,stop)
+ }
+ ver(100,P-.2,-1,fit?fascia43:pier43);ver(103,P+.2,1,fit?fascia43:pier43)
+ ver(106,Q-.185,-1);ver(109,Q+.185,1)
+ if(loop||five)ver(2001,L+.051,1)
+ if(loop){
+  ver(2004,10.229,-1)
+  let id=2020
+  for(let [a,b] of [[L+.051,P-.2],[P+.2,Q-.185],[Q+.185,10.229]]){
+   bar(id,false,3.45,1,a,b,3,true);bar(id+3,false,fascia43,-1,a,b,3,true);id+=6
+  }
+ }
+ for(let [id,a,b] of [[112,.29,L-.051],[2007,L+.051,P-.22],[115,P+.22,Q-.185],[118,Q+.185,R-.051]])bar(id,false,B-.2,-1,a,b,4)
+ return rows
+}
+function scene45(source,o){
+ let rows=source.slice()
+ for(let i=99;i<120;i++)delete rows[i]
+ for(let i=1139;i<1155;i++)delete rows[i]
+ for(let [id,...r] of coves45(o.loop,o.five45,!o.noFit&&!o.isolate))rows[id-1]=r
+ return rows
+}
+
+// Reserved rows in the version 2 file format.
+for(let i=0;i<21;i++)block(0,0,0,1,1,1,"ffffff","reserved45",3)
+
+
+
+
+
+
+
+
+
+
+
 const angles=[[8.17,1.55,9.75,-20,12,0,641],[8.01,1.5,.93,191,13,0,637],[9.77,1.52,1.12,-95,10,0,697],[3.96,1.54,9.37,30,16,0,630]]
 const oak='bc8a60',wal='81583f',leg='384245',felt='406568',linen='d2c4a9',ivory='ede5d6'
 let type='table',area=0
@@ -668,8 +713,8 @@ piece(3.42,1.084,2.449,2.215,.017,.036,'c7c9c6','metal')
 piece(3.42,2.276,2.449,2.215,.022,.036,'c7c9c6','metal')
 piece(3.42,1.10,2.449,2.215,1.176,.014,'d3dddd','opaque32')
 // Walnut wrap and shallow tower in front of pier
-for(let x of [5.635,6.12])piece(x,0,2.45,.045,2.296,.995,oak)
-piece(5.675,0,3.425,.45,2.296,.02,oak)
+for(let x of [5.635,6.12])piece(x,0,2.45,.045,2.29,.995,oak)
+piece(5.675,0,3.425,.45,2.29,.02,oak)
 piece(5.635,.085,2.145,.53,2.202,.324,wal)
 piece(5.665,0,2.19,.47,.085,.27,'302821','base')
 piece(5.643,.10,2.123,.515,2.166,.022,oak)
@@ -945,9 +990,9 @@ const fixtures=[[5.12,6.74,.14,2.15],[6.59,6.74,.14,2.15],[2.93,1.364,1.8,.092],
 for(let [x,z,w,d] of fixtures){
 let y=z<2?2.394:2.806;block(x-w/2,y,z-d/2,w,z<2?.08:.114,d,ivory,'task')
 block(x-w/2+.013,y-.006,z-d/2+.013,w-.026,.012,d-.026,'fffef2','lens')}
-for(let [a,b] of [[3.57,5.624],[6.176,8.589],[9.111,10.03]]){
-for(let z of [3.6,9.58]){block(a,2.29,z-.065,b-a,.073,.13,ivory,'extra');block(a,2.363,z-.02,b-a,.01,.04,'fff2ce','extraLed')}
-if(a<4||b>10){let x=a<4?a:b;block(x-.065,2.29,3.6,.13,.073,5.98,ivory,'extra');block(x-.02,2.363,3.6,.04,.01,5.98,'fff2ce','extraLed')}}
+for(let i=0;i<16;i++)block(0,0,0,1,1,1,"ffffff","reserved45",3)
+
+
 angles.push([4.85,1.24,6.89,69,0,0,615],[4.84,1.62,1.44,-92,1,0,630],[7.65,1.55,2.3,163,-7,0,646],[8.74,1.55,8.54,8,-7,0,635])
 angles[0]=[8.07,1.62,9.31,-19,1,0,647]
 
@@ -1105,7 +1150,7 @@ let fog40=null;const pane40=new Map(),showerId40=new Uint16Array(W*Y)
  let t=z1+u*dif+v*dig,d=pers?1/t:t,ii=j*W+i
  if(d>=depth[ii]-.000015)continue
  let layer44=ghost&&group28;if(layer44){if(wallKey[ii]&&wallZ[ii]<=d)continue;if(wallId40)wallId40[ii]=k;wallKey[ii]=group28;wallZ[ii]=d}
- if(kind==='shower40'){if(!paneDepth[ii]||paneDepth[ii]>d){paneDepth[ii]=d;showerId40[ii]=k;if(topId40)topId40[ii]=k;glint[ii]=N<4?94:1}continue}
+ if(kind==='shower40'){if(!paneDepth[ii]||paneDepth[ii]>d){paneDepth[ii]=d;showerId40[ii]=k;if(topId40)topId40[ii]=k;glint[ii]=k===622?(N<2?1:94):(N<4?94:1)}continue}
  if(kind==='clearTop'){
  if(!paneDepth[ii]||paneDepth[ii]>d){
  paneDepth[ii]=d;if(topId40)topId40[ii]=k
@@ -1122,7 +1167,7 @@ let fog40=null;const pane40=new Map(),showerId40=new Uint16Array(W*Y)
  let wy=y+(d-(pers?0:26))*se-V*ce,wz=z+sa*U-ca*((d-(pers?0:26))*ce+V*se)
  if(kind==='glass')h=.92+(wy-.79)*.083
  else{
- h=(pers||mode===0?.83+.21*Math.max(0,1-wz/11):1)
+ h=(pers||mode<=1?.83+.21*Math.max(0,1-wz/11):1)
  if(N!==3&&N!==2)h*=.89+.11*Math.min(1,Math.max(0,wy*3.2))
 
  }
@@ -1135,10 +1180,13 @@ let fog40=null;const pane40=new Map(),showerId40=new Uint16Array(W*Y)
  dist=Math.abs(2.67-wz)
  off=wx<P?Math.max(.22-wx,0,wx-(P-.22)):wx<Q?Math.max(P+.22-wx,0,wx-(Q-.22)):Math.max(Q+.22-wx,0,wx-(R-.051))
  }else{
- dist=Math.min(Math.abs(Math.abs(wx-5.90)-.28),Math.abs(Math.abs(wx-8.85)-.265))
- off=Math.max(head43-wz,0,wz-(o.noFit||o.isolate||under?(wx<7.4?pier43:foot43):fascia43))
+ dist=Math.min(Math.abs(Math.abs(wx-5.90)-.276),Math.abs(Math.abs(wx-8.85)-.261))
+ off=Math.max(head43-wz,0,wz-(o.noFit||o.isolate?(wx<7.4?pier43:foot43):fascia43))
  }
- if(loop&&wz>=3.15&&wz<10.3)dist=Math.min(dist,Math.abs(wx-3.57),Math.abs(wx-10.03),Math.abs(wz-3.6),Math.abs(wz-9.58))
+ if(wz>=head43&&wz<=foot43){
+ if(o.five45||loop)dist=Math.min(dist,Math.abs(wx-3.477))
+ if(loop){dist=Math.min(dist,Math.abs(wx-10.153),Math.abs(wz-3.526),Math.abs(wz-9.584));off=Math.max(3.45-wz,0,wz-fascia43)}
+ }
  let q=dist*dist+off*off
  let fade=1,fadeB=Math.max(0,Math.min(1,(4.95-wz)/3.8)),amb=main+(.15+.5*fadeB)*(belt-main)
  if(rear>.06){q=.22+Math.pow(Math.min(1.25,Math.abs(wx-(wx<6.3?4.77:8.28))),2)*.38;amb=main*.93}
@@ -1147,11 +1195,11 @@ let fog40=null;const pane40=new Map(),showerId40=new Uint16Array(W*Y)
  lamp=az*(1.23/(1+q*4.7)+.34/(1+q*.81))
  if(wx>6.1&&wx<8.665&&wz>3.1)lamp+=az*.92/(1+4*((2.415-dist)**2+off*off))
  bounce*=.54
- }else if(kind==='beam'){
+ }else if(kind==='beam'||kind==='channel'){
  if(N===2)bounce*=.56
  else if(wy>2.32)lamp=az*1.34/(1+q*5+(wy-2.39)**2*11)
  else bounce*=.81
- }else if(kind==='channel')bounce*=.74
+ }
  else if(kind==='led')lamp=3*az
  else if(kind==='floor'){
  let edge=Math.min(Math.abs(wx-10.25),wz<2.5?wx:Math.abs(wx-3.35),Math.hypot(Math.max(0,Math.abs(wx-5.9)-.22),Math.max(0,Math.abs(wz-2.95)-.48)))
@@ -1175,7 +1223,7 @@ let fog40=null;const pane40=new Map(),showerId40=new Uint16Array(W*Y)
  let red=R*(gain+.072*h*v),green=G*h*(base*1.08+v*(.96-.135*warm)),blue=B*h*(base*1.32+v*(.87-.31*warm))
  if(o.sky!=="night"){
  let sunlight=(o.sky==="sunny"?1.08:.82)*(.13+.48/(1+wz*.25))*(1-.32*(wx<5.9?(o.left??.66):(o.right??.4)))
- if(kind==='lid'||kind==='beam')sunlight*=.5
+ if(kind==='lid'||kind==='beam'||kind==='channel')sunlight*=.5
  if(o.seal&&wx>7.6)sunlight*=1-.64*Math.min(1,(wx-7.6)/2.3)*Math.exp(-wz*.54);red+=R*sunlight*.88;green+=G*sunlight;blue+=B*sunlight*1.11
  }
  if(o.sky==='sunny'&&wz>0&&wz<6.4&&wy<2.28&&kind!=='fabric'&&kind!=='glass'&&kind!=='bar'&&kind!=='boxshade'){
@@ -1328,8 +1376,8 @@ if(kind==='glass'&&o.sky!=="night"){if(o.sky==="sunny"){red=245-wy*32;green=255-
  if(filter40){let m=(img[b]*.28+img[b+1]*.57+img[b+2]*.15)/filter40[3];for(let i=0;i<3;i++)img[b+i]=filter40[i]*m}if(layer44){wallRGB[ii*3]=img[b];wallRGB[ii*3+1]=img[b+1];wallRGB[ii*3+2]=img[b+2];for(let q=0;q<4;q++)img[b+q]=(save44>>>(8*q))&255}else img[b+3]=255}
  }}
  }
- ;(o.day?A:styled[o.palette||0]).forEach(([X,h,Z,w,Ht,d,color,kind,zone,orientation,travel26,ext],ix)=>{
- if(o.reflect&&(kind==='mirror32'||Z>=17.013||X>6.36||Z+d<9.5||X+w<3.2))return
+ ;(o.day?A:scene45(styled[o.palette||0],o)).forEach(([X,h,Z,w,Ht,d,color,kind,zone,orientation,travel26,ext],ix)=>{
+ if(kind==='reserved45')return; if(kind==='opaque32'&&o.clear45)kind='shower40'; if(o.reflect&&(kind==='mirror32'||Z>=17.013||X>6.36||Z+d<9.5||X+w<3.2))return
  if(ext===3&&!o.sign29&&!o.walk27&&!(o.photo27>=18))return
  if((ext===4||ext===5)&&!o.walk27||ext===6&&o.walk27)return
  let leaf=o.walk27?(ext===1||ext===2?ext:ext===4?3:orientation==='closed'?4:ext===5?5:0):0
@@ -1337,7 +1385,7 @@ if(kind==='glass'&&o.sky!=="night"){if(o.sky==="sunny"){red=245-wy*32;green=255-
  if(o.photo27>=10&&o.photo27<=20&&['built26','linen26','bed','chair','table'].includes(kind)&&zone)return
  if(o.day&&o.photo27<10&&(ext||zone>0&&['partition26','opal26'].includes(kind)))return
  if(o.photo27>=10&&['bar','fabric','boxshade'].includes(kind))return; if(!pers&&!under&&!showBeams&&h>2.31)return; if(o.pulled&&travel26){X+=travel26[0];Z+=travel26[1]}
- if((kind==='channel'||kind==='led')&&zone===3&&!o.noFit&&!o.isolate&&!under)d=Math.min(d,fascia43-Z)
+
  if(o.plan26&&Ht>1.25)Ht=.28; if(o.plan26&&(h>1.45||kind==='lid'||kind==='beam'||kind==='slat'||kind==='slatP'||kind==='rail'||kind==='railP'))return;
  if(['library','opened','closed','books'].includes(orientation)){
  if(o.day||under||o.isolate||(orientation==='books'&&o.noBooks)||(orientation==='opened'&&!o.openDoor)||(orientation==='closed'&&o.openDoor))return
@@ -1398,14 +1446,14 @@ if(kind==='glass'&&o.sky!=="night"){if(o.sky==="sunny"){red=245-wy*32;green=255-
  
  
  let shade=kind==='beam'&&highlight&&mode<2?'35948c':kind==='post'&&highlight&&mode<2?'d58e48':color
- let key40=ix+1,override40=!o.day&&paint40[key40]
+ let key40=ix+1,override40=!o.day&&paint40[key40];if(kind==='channel'||kind==='beam'&&ix>=17&&ix<=26){override40=highlight&&mode<2?null:paint40[23]||colors[o.palette||0][0];if(kind==='channel'&&highlight&&mode<2)shade='35948c'}
  if(!o.day&&!o.reflect){
- let row=styled[o.palette||0][ix],family=row[12],material=family?.startsWith('sofa')&&row[1]>.1?'sofa':kind
- let label=material==='sofa'?'沙發面料':family?.startsWith('seat')?(kind==='chair'?'椅架':'椅面'):names40[kind]||'模型部件'
+ let row=zone===3||zone===4?[X,h,Z,w,Ht,d,color,kind,zone]:styled[o.palette||0][ix],family=row[12],material=family?.startsWith('sofa')&&row[1]>.1?'sofa':kind
+ let label=key40===622?(o.clear45?'會議透明玻璃':'會議霧面玻璃'):material==='sofa'?'沙發面料':family?.startsWith('seat')?(kind==='chair'?'椅架':'椅面'):names40[kind]||'模型部件'
  if(kind==='built26'&&zone===2){if(Z>12.5&&Z<14.73)label=X>5.13?'床組':h>.52?'床頭燈':'床頭櫃';else if(Z<11.4)label='休息室高櫃'}
  if(kind==='built26'&&zone===1)label=Z>15.5?'茶水區':Z<12&&X>7.4?'秘書桌':'秘書室家具'
  if(kind==='paper'&&zone===2&&Z>14.8)label='盥洗室牆面'
- let base=kind==='clearTop'?dc[8]:shade
+ let base=kind==='channel'||kind==='beam'&&ix>=17&&ix<=26?colors[o.palette||0][0]:kind==='clearTop'?dc[8]:shade
  meta40[key40]={kind,base,label,material,group:family||null,row}
  }
  filter40=override40&&unique40.has(kind)?[...rgb40(override40),kind==='tile26'?69:kind==='doorGlass'?120:kind==='hallSign'?200:222]:null
@@ -1427,7 +1475,7 @@ if(kind==='glass'&&o.sky!=="night"){if(o.sky==="sunny"){red=245-wy*32;green=255-
  v=u}
  if(v.length<3)continue
  let screen=v.map(([u,v,d])=>[cx+u*scale/(pers?d:1),cy+v*scale/(pers?d:1),pers?1/d:d])
- let f=kind==='glass'?1:(pers||mode===0?[1.03,.84,.81,1,.94,.86]:[.90,.85,.91,1,.74,.95])[N]
+ let f=kind==='glass'?1:(pers||mode<=1?[1.03,.84,.81,1,.94,.86]:[.90,.85,.91,1,.74,.95])[N]
  let col=rgb.map(x=>x*f)
  for(let i=1;i<screen.length-1;i++)tri(screen[0],screen[i],screen[i+1],col,ix+1,N,kind)
  }
@@ -1497,7 +1545,7 @@ if(!o.day&&!under&&mist.some(Boolean)){
 angles.push(...[[7.46,1.37,3.52,141,-21,0,710],[6.96,1.096,7.45,-74,-15,0,970],[7.6,1.48,7.6,-64,-17,0,774]]);angles.push([8.88,1.51,2.18,10,-1,0,690],[4.68,1.6,4.79,0,-9,0,615],[2.78,1.52,1.34,-90,-12,0,592],[5.04,1.16,7.23,87,-16,0,755],[4.76,1.26,6.84,65,-12,0,493])
 angles.push([5.18,1.195,6.626,51,-4,0,1000],[5.11,1.52,1.625,-106,-8,0,646]);angles.push([8.275,1.48,16.84,-7,-10,0,440],[9.91,1.39,13.87,-95,-17,0,595],[8.76,1.47,15.34,-94,-21,0,668],[9.91,1.55,15.77,-38,-11,0,536],[3.76,1.55,11.03,151,-14,0,460],[3.75,1.48,14.39,16,-7,0,451],[4.17,1.57,15.01,155,-16,0,427],[4.16,1.35,12.61,153,-21,0,603],[9.79,1.51,2.17,-92,-3,0,646],[2.97,9.0,1.31,0,-90,0,1590],[9.57,1.53,9.59,-42,-5,0,450],[7.89,1.52,12.69,172,-6,0,442])
 angles[23]=[8.01,1.48,3.34,18,-6,0,560];angles[5]=[5.36,1.55,1.51,-94,-9,0,500]
-let hit17=null,tap17=null,before17=null;let panel15=1,painting15=null;let loopMode=false,angle=30,enabled=true
+let hit17=null,tap17=null,before17=null;let panel15=1,painting15=null;let five45=false,clear45=false,loopMode=false,angle=30,enabled=true
 const $=id=>document.getElementById(id)
 let mode=0,index=10,cam,zoom=1,dx=0,dy=0,anim=0,wait=0,drag=null
 const titles=['入口看向窗帶','柱旁回望 506','正看後方兩個門洞','沿窗帶看向左端','窗側斜看中央柱','沿窗帶看回主空間','從半高牆看向 506','從 506 側看右牆','505 入口看進 503','505 斜看主空間']
@@ -1523,41 +1571,43 @@ function diagram(mini=false){
  function rect(x,z,w,d,col,extra=''){s+='<rect x="'+X(x)+'" y="'+Z(z)+'" width="'+w*k+'" height="'+d*k+'" fill="'+col+'" '+extra+'/>'}
  function line(x,z,u,v,c,w=2,ext=''){s+='<path d="M'+X(x)+' '+Z(z)+'L'+X(u)+' '+Z(v)+'" stroke="'+c+'" stroke-width="'+w+'" '+ext+'/>'}
  function txt(x,z,t,sz=18,c='#203c39'){s+='<text x="'+X(x)+'" y="'+Z(z)+'" fill="'+c+'" font-weight="600" font-size="'+sz+'" text-anchor="middle">'+t+'</text>'}
- if(!mini){s+='<rect width="100%" height="100%" fill="#fcfcfa"/>';txt(5,-1.17,'副審計長辦公室　／　天花反射圖',24)
+ if(!mini){s+='<rect width="100%" height="100%" fill="#fcfcfa"/>';txt(5,-1.17,'副審計長辦公室　／　天花反射圖　·　'+(loopMode?'三個方框':five45?'五條間接':'四條間接'),22)
  line(0,-.61,5.90,-.61,'#899895');for(let x of [0,P])line(x,-.72,x,-.52,'#899895')
  txt(2.95,-.78,'5.90 m',15);line(11,B,11,C,'#899895');for(let z of [B,C])line(10.85,z,11.15,z,'#899895')
- txt(11.02,6.43,'7.55 m',16);txt(11.4,B+.1,'B′',18);txt(11.4,C+.1,'C′',18)}
+ rect(10.5,6.09,1.05,.45,'#fcfcfa');txt(11.02,6.43,'7.55 m',16);txt(11.4,B+.1,'B′',18);txt(11.4,C+.1,'C′',18)}
  for(let [x,z,w,d,g] of slabs)if(!g||rear)rect(x,z,w,d,g?'#ebe6dd':'#edf1ef')
- for(let [x,z,u,v,t,g,y] of walls)if((!g||rear)&&!y)line(x,z,u,v,t==='half'?'#a98660':'#52635f',mini?10:6,t==='half'?'stroke-dasharray="8 4"':'')
+ for(let [x,z,u,v,t,g,y] of walls)if((!g||rear)&&!y&&(mini||z<=D&&v<=D))line(x,z,u,v,t==='half'?'#a98660':'#52635f',mini?10:6,t==='half'?'stroke-dasharray="8 4"':'')
  if(rear){
  rect(3.35,14.78,2.95,2.37,'#dae8e9')
- line(6.30,10.4,6.30,D,'#52635f',6);line(3.35,14.78,3.59,14.78,'#52635f',6);line(4.44,14.78,6.30,14.78,'#52635f',6)
- line(5.39,15.94,5.39,D,'#45839e',4);line(10.25,10.38,10.25,D,'#45839e',5)
- line(6.30,D,7.375,D,'#638e93',7);line(9.175,D,10.25,D,'#638e93',7)
+ line(6.30,10.71,6.30,D,'#52635f',6); line(3.35,14.78,3.584,14.78,'#52635f',6);line(4.438,14.78,6.30,14.78,'#52635f',6)
+ line(5.39,16.512,5.39,D,'#45839e',4);line(10.25,10.39,10.25,D,'#45839e',5);line(5.39,15.015,5.39,15.375,'#45839e',4)
+ if(!mini)line(3.35,D,6.30,D,"#52635f",5);line(6.30,D,7.375,D,'#638e93',7);line(9.175,D,10.25,D,'#638e93',7)
  if(mini){line(0,19.82,11.8,19.82,'#698589',5);txt(5.0,19.47,'走廊',28)}
 }
- if(!mini)for(let [x,z,w,d,g] of beams)if(!g||rear)rect(x,z,w,d,g?'#97b6b1':'#318881')
+ if(!mini)for(let [x,z,w,d,g] of beams)if((!g||rear)&&z<D)rect(x,z,w,Math.min(d,D-z),g?'#97b6b1':'#318881')
  for(let [a,b] of bays){if(a>9&&$('seal').checked){rect(a,-.20,b-a,.18,'#52635f');continue}rect(a,-.20,b-a,.13,'#a5d9ee');line(a,-.28,b,-.28,'#45839e',4)}
- for(let [x,z,w,d,g] of posts)if(!g||rear)rect(x-w/2,z-d/2,w,d,'#da964f')
+ for(let [x,z,w,d,g] of posts)if((!g||rear)&&z<D)rect(x-w/2,z-d/2,w,d,'#da964f')
  if(!mini){
- if($('fitToggle').checked)for(let [x,y,z,w,h,d,c,t,g,k] of A)if(k==='fit'&&(!g||rear))rect(x,z,w,d,'#c8baa6','opacity=".42"')
- if(loopMode)for(let [a,b] of [[3.57,5.624],[6.176,8.589],[9.111,10.03]]){
- for(let z of [3.6,9.58])line(a,z,b,z,'#d97917',7)
- if(a<4||b>10){let x=a<4?a:b;line(x,3.6,x,9.58,'#d97917',7)}}
+
+
+
+
  if($('slatSwitch').checked)for(let [x,y,z,w,h,d,c,t] of A)if((t==='slat'||t==='slatP')&&useGrille(t,x,$('meetDir').value,$('passDir').value))rect(x,z,w,d,'#805838')
- for(let z of [6.29,7.43])rect(4.18,z-.06,.12,.12,'#be8335');for(let [x,z,w,d] of fixtures)rect(x-w/2,z-d/2,w,d,'#026295')
+ for(let [x,y,z,w,h,d,c,t] of A)if(t==='pictureTrack'||t==='spotBody')rect(x,z,w,d,'#79522c');for(let [x,z,w,d] of fixtures)rect(x-w/2,z-d/2,w,d,'#026295')
  
- txt(1.48,1.38,'窗側窄區',18);txt(4.45,2.07,'半高牆',16,'#875723');txt(7.4,5.68,'503',28)
+ txt(7.37,6.5,'503',23)
  
- if($('fitToggle').checked){for(let k=0;k<7;k++)rect(ends[k],9.66,ends[k+1]-ends[k],.685,(k===1||k===5)?'#ffba5e':'#583d30','stroke="#62462d" stroke-width="1"')
- line(3.78,9.66,4.77,9.66,'#735337',3)
- txt(4.27,9.51,'506 暗門',14);txt(9.64,9.51,'505 入口',14);txt(6.98,9.51,'入口櫃牆',15)}
- lamps.forEach(([p,a,b,s],i)=>{
- const v=p+.076*s
- if(i<4)line(v,a,v,$('fitToggle').checked?fascia43:b,'#d97917',7)
- else line(a,v,b,v,'#d24f38',7)
- })
- if(rear){txt(4.61,12.04,'506 休息室',17);txt(8.38,12.63,'505 秘書室',19);txt(4.82,15.5,'507 盥洗室',17);txt(7.9,16.72,'雙開大門',16);txt(7.37,15.97,'茶水櫃',14);for(let [a,b,c,w,h,d,col,t,g] of A)if(g&&g<3&&t==='lens'&&b>2.25&&c<D)rect(a,c,w,d,'#026295');txt(8.37,15.24,'三排線燈',14)}
+ if($('fitToggle').checked){rect(L+.051,fascia43,9.16-L-.051,foot43-fascia43,'#583d30')
+ txt(4.27,10.08,'暗門',14,'#fff');txt(6.98,10.08,'入口櫃牆',15,'#fff')}
+ for(let [id,x,y,z,w,h,d,c,t,g] of coves45(loopMode,five45,$('fitToggle').checked))if(t==='channel'&&h===.022)rect(x,z,w,d,g===4?'#d24f38':'#d97917','shape-rendering="crispEdges"')
+
+
+
+
+
+
+
+ if(rear){txt(4.56,12.04,'506 休息室',17);txt(7.49,12.80,'505 秘書室',19);txt(4.40,15.48,'507 盥洗室',15);txt(7.99,16.80,'雙開大門',15);for(let [a,b,c,w,h,d,col,t,g] of A)if(g&&g<3&&t==='lens'&&b>2.25&&c<D)rect(a,c,w,d,'#026295');}
  txt(5.15,rear?18.04:11.54,'藍色為工作燈，橙線為主區燈槽，紅線為窗側燈槽。',16)
  txt(5.15,rear?18.53:12.05,'窗格與樑斷面依照片推估，入口與休息區尺寸待複測。非施工圖。',15,'#8a693b')
  }else{
@@ -1578,7 +1628,7 @@ function draw(fast=false){
  v.style.width=w+'px';v.style.height=h+'px'
  let sc=Math.min(fast?.8:Math.max($('quality').checked?2:1.35,devicePixelRatio), (fast?590:$('quality').checked?2300:1550)/Math.max(w,h))
  let W=cv.width=Math.max(1,Math.round(w*sc)),Y=cv.height=Math.max(1,Math.round(h*sc))
- let opt={sign29:mode===4&&angle===43,office29:enabled?+$('office29').value/100:0,tea29:enabled?+$('tea29').value/100:0,ghost28:mode===0&&$('ghost28').checked,photo27:mode===2?index:-1,plan26:mode===4&&angle===39,pulled:$('pulled26').checked,seal:$('seal').checked,spot:enabled?+$('spot').value/100:0,slideTV:$('slideTV').checked,desk:deskValues(),opacity:+$('opacity').value,rug:$('rug').value.slice(1),seats:upholstery(),meetDir:$('meetDir').value,passDir:$('passDir').value,bookLight:enabled?+$('bookPower').value/100:0,openDoor:$('door').value==='open',noBooks:!$('books').checked,palette:+$('palette').value,sky,left:+$('shadeL').value/100,right:+$('shadeR').value/100,noSlat:!$('slatSwitch').checked,hideTask:!$('beamsOn').checked,work:enabled?+$('taskLight').value/100:0,loop:loopMode,noFit:!$('fitToggle').checked,mode:mode===4?2:mode,main:enabled?+$('power').value/100:0,belt:enabled?+$('windowPower').value/100:0,temp:+$('kelvin').value,day:mode===2,cam,zoom,dx,dy,fast,all:$('more').checked,showBeams:mode===4||mode===2||$('beamsOn').checked||$('only').checked,cut:$('clip').checked,highlight:mode!==2&&$('highlight').checked,pipe:$('pipes').checked,isolate:mode<2&&$('only').checked}
+ let opt={sign29:mode===4&&angle===43,office29:enabled?+$('office29').value/100:0,tea29:enabled?+$('tea29').value/100:0,ghost28:mode===0&&$('ghost28').checked,photo27:mode===2?index:-1,plan26:mode===4&&angle===39,pulled:$('pulled26').checked,seal:$('seal').checked,spot:enabled?+$('spot').value/100:0,slideTV:$('slideTV').checked,desk:deskValues(),opacity:+$('opacity').value,rug:$('rug').value.slice(1),seats:upholstery(),meetDir:$('meetDir').value,passDir:$('passDir').value,bookLight:enabled?+$('bookPower').value/100:0,openDoor:$('door').value==='open',noBooks:!$('books').checked,palette:+$('palette').value,sky,left:+$('shadeL').value/100,right:+$('shadeR').value/100,noSlat:!$('slatSwitch').checked,hideTask:!$('beamsOn').checked,work:enabled?+$('taskLight').value/100:0,loop:loopMode,five45,clear45,noFit:!$('fitToggle').checked,mode:mode===4?2:mode,main:enabled?+$('power').value/100:0,belt:enabled?+$('windowPower').value/100:0,temp:+$('kelvin').value,day:mode===2,cam,zoom,dx,dy,fast,all:$('more').checked,showBeams:mode===4||mode===2||$('beamsOn').checked||$('only').checked,cut:$('clip').checked,highlight:mode!==2&&$('highlight').checked,pipe:$('pipes').checked,isolate:mode<2&&$('only').checked}
  if(mode===2&&index>=10){
  opt.day=false;opt.main=.64;opt.work=.54;opt.belt=.52;opt.noFit=true;opt.openDoor=true;opt.sky='cloud';opt.noSlat=true
  if(index===15){opt.noFit=true;opt.seal=false}
@@ -1602,7 +1652,7 @@ function select(i){
  mix(48);reset()
 }
 function go(m){if($('sw40'))$('sw40').hidden=m===2||m===3;
- $('ghostLabel28').hidden=m!==0;if(m<2){$('areas28').open=true;$('structure28').open=true}mode=m;let compare=m===2,plan=m===3
+ document.querySelectorAll('#normal .glass45').forEach(e=>e.hidden=m!==0); $('ghostLabel28').hidden=m!==0;if(m<2){$('areas28').open=true;$('structure28').open=true}mode=m;let compare=m===2,plan=m===3
  $('side').scrollTop=0
  Array.from($('nav').children).forEach((b,i)=>b.classList.toggle('active',i===(m===4?0:m+1)))
  $('stage').classList.toggle('match',compare)
@@ -1612,7 +1662,7 @@ function go(m){if($('sw40'))$('sw40').hidden=m===2||m===3;
  $('flat').textContent=m===1?'正下方':'正上方'
  $('tag').textContent=['01　/　空間模型','02　/　裸頂','','04　/　天花反射圖'][m]
  $('heading').textContent=['全室空間模型','全室樑底與照明','','窗側朝上'][m]
- $('explain').textContent=['將游標移到牆面或輕點牆面，便能看清隔間。可在「牆面、樑柱與管線」關閉透視。','底板已移除。兩條縱樑從窗邊往後延伸，在中央柱與入口附近和橫樑相交。','', '主區橙線依所選方案切換。木色為格柵，藍色為直下燈，紅線為窗側間接照明。'][m]
+ $('explain').textContent=['將游標移到牆面或輕點牆面，便能看清隔間。可在「牆面、樑柱與管線」關閉透視。','底板已移除。兩條縱樑從窗邊往後延伸，在中央柱與入口附近和橫樑相交。','', '橙色為主區燈槽，棕色為書法投射燈與櫃頂。木色為格柵，藍色為直下燈，紅線為窗側間接照明。'][m]
  if(compare)select(index);else reset()
 }
 Array.from($('nav').children).forEach((b,i)=>b.onclick=()=>go(i===0?4:i-1))
@@ -1664,8 +1714,18 @@ $('stage').onwheel=t=>{if((mode===4||mode<2)&&!t.ctrlKey){t.preventDefault();let
 window.onkeydown=t=>{if(mode===2&&!$('dialog').open&&t.target!==$('slide')&&['ArrowRight','ArrowLeft'].includes(t.key))select(index+(t.key==='ArrowRight'?1:-1))}
 $('savePlan').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([diagram()],{type:'image/svg+xml;charset=utf-8'}));a.download='503-wall-RCP.svg';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 $('slatSwitch').onchange=()=>draw();$('fitToggle').onchange=()=>draw()
-function chooseLoop(value){loopMode=value;$('straight').classList.toggle('active',!value);$('loops').classList.toggle('active',value);draw()}
-$('straight').onclick=()=>chooseLoop(false);$('loops').onclick=()=>chooseLoop(true)
+function sync45(){
+ let pattern=loopMode?3:five45?5:4
+ for(let b of document.querySelectorAll('[data-cove],[data-pane45]')){
+  let on=b.dataset.cove?+b.dataset.cove===pattern:+b.dataset.pane45===+clear45
+  b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)
+ }
+ for(let h of document.querySelectorAll('.help45'))h.textContent=loopMode?'三個樑間各一圈，四角封閉。':five45?'四條樑側燈槽，另加書法牆上方一條。':'兩道縱樑左右各一條。'
+}
+function chooseLoop(value,five=false){loopMode=value;five45=!value&&five;sync45();draw()}
+for(let b of document.querySelectorAll('[data-cove]'))b.onclick=()=>{if(mode<2&&!$('beamsOn').checked)$('beamsOn').checked=true;chooseLoop(+b.dataset.cove===3,+b.dataset.cove===5)}
+for(let b of document.querySelectorAll('[data-pane45]'))b.onclick=()=>{clear45=!!+b.dataset.pane45;sync45();draw()}
+
 function lightLabels(){for(let [a,b] of [['office29','officeVal'],['tea29','teaVal']])$(b).textContent=enabled?$(a).value+'%':'關閉';$('spotVal').textContent=enabled?$('spot').value+'%':'關閉';$('lightOutput').textContent=enabled?$('bookPower').value+'%':'關閉';
  $('tVal').textContent=$('taskLight').value+'%'
  $('aVal').textContent=$('power').value+'%'
@@ -1673,7 +1733,7 @@ function lightLabels(){for(let [a,b] of [['office29','officeVal'],['tea29','teaV
  $('onoff').textContent=enabled?'燈光開啟':'燈光關閉';$('onoff').classList.toggle('active',enabled)
 }
 $('onoff').onclick=()=>{enabled=!enabled;lightLabels();draw()}
-$('defaultLight').onclick=()=>{enabled=true;$('office29').value=85;$('tea29').value=65;$('spot').value=80;$('bookPower').value=65;$('taskLight').value=85;chooseLoop(false);$('power').value=90;$('windowPower').value=65;$('kelvin').value=.58;lightLabels();reset()}
+$('defaultLight').onclick=()=>{enabled=true;$('office29').value=85;$('tea29').value=65;$('spot').value=80;$('bookPower').value=65;$('taskLight').value=85;chooseLoop(false);$('power').value=90;$('windowPower').value=65;$('kelvin').value='.58';lightLabels();reset()}
 for(let key of ['office29','tea29','power','windowPower','kelvin','taskLight'])$(key).oninput=()=>{enabled=true;lightLabels();schedule()}
 $('rcp').onclick=()=>go(3)
 Array.from($('angles').children).forEach((b,i)=>b.onclick=()=>{angle=i;$('walk').value=i===0?100:0;updateView();Array.from($('angles').children).forEach((n,j)=>n.classList.toggle('active',i===j));reset()})
@@ -1684,7 +1744,7 @@ deskDefaults.forEach((_,i)=>$('decor'+i).oninput=seatChange)
 $('opacity').oninput=seatChange
 ;[22,21,20,4,5].forEach((num,i)=>$('detailView'+i).onclick=()=>face(num))
 $('restoreDecor').onclick=()=>{setDecor(deskDefaults);seatChange()}
-const seatDefaults=['#19191b','#222224','#222224','#c8bcaa'],seatKey='office503.palette.44'
+const seatDefaults=['#19191b','#222224','#222224','#c8bcaa'],seatKey='office503.palette.45'
 function upholstery(){return seatDefaults.map((_,i)=>$('seat'+i).value.slice(1))}
 function captureSeats(){return {version:1,decor:deskValues(),opacity:+$('opacity').value,rug:$('rug').value,palette:+$('palette').value,seats:upholstery().map(c=>'#'+c)}}
 function seatMessage(t){$('seatStatus').textContent=t}
@@ -1776,7 +1836,7 @@ function snapshot15(){
  for(let key of toggles15)controls[key]=!!$(key).checked
  for(let key of levels15)controls[key]=+$(key).value
  for(let key of Object.keys(choices15))controls[key]=$(key).value
- return {paint40:{...paint40},version:2,room:'503',controls,colors:captureSeats(),mode,index,angle,cam:cam.slice(),zoom,dx,dy,sky,enabled,loopMode,panel:panel15,art:painting15}
+ return {paint40:{...paint40},version:2,room:'503',controls,colors:captureSeats(),mode,index,angle,cam:cam.slice(),zoom,dx,dy,sky,enabled,loopMode,five45,clear45,panel:panel15,art:painting15}
 }
 function status15(t){$('notice15').textContent=t;seatMessage(t);clearTimeout(status15.timer);status15.timer=setTimeout(()=>$('notice15').textContent='',5100)}
 function export15(){
@@ -1787,18 +1847,18 @@ function image15(url){
 }
 async function restore15(v){
  if(v.version===1){applySeats(v);seatChange();return}
- let c=v.controls,valid= (a,max)=>Number.isInteger(a)&&a>=0&&a<=max
+ let c={...v.controls};if(!c.kelvin)c.kelvin=".58";let valid= (a,max)=>Number.isInteger(a)&&a>=0&&a<=max
  if(v.room!=='503'||v.version!==2||!valid(v.mode,4)||!valid(v.index,photos.length-1)||!valid(v.angle,angles.length-1)||!valid(v.panel,6)||!['sunny','cloud','night'].includes(v.sky)||typeof v.enabled!=='boolean'||typeof v.loopMode!=='boolean'||!Array.isArray(v.cam)||v.cam.length!==7||![...v.cam,v.zoom,v.dx,v.dy].every(n=>Number.isFinite(n)&&Math.abs(n)<1000000)||v.zoom<.45||v.zoom>5||!toggles15.every(k=>typeof c[k]==='boolean')||!levels15.every(k=>valid(c[k],100))||!Object.keys(choices15).every(k=>choices15[k].includes(c[k])))throw Error()
  if(v.art!==null&&(typeof v.art!=='string'||!/^data:image\/(png|webp|jpeg);base64,/i.test(v.art)))throw Error()
  let image=v.art===painting15?null:await image15(v.art||initialPainting)
  applySeats(v.colors);paint40=read40(v.paint40);history40=[];window.restore40()
  if(image){artJob++;painting15=v.art;setBrush(image);$('brushPreview').src=v.art||initialPainting;$('artNote').textContent=v.art?'已匯入自訂作品。':'繁體行書示意稿，非書法家真跡。'}
  $('pulled26').checked=c.pulled26===true;for(let k of toggles15)$(k).checked=c[k]
- for(let k of [...levels15,...Object.keys(choices15)])$(k).value=String(c[k])
+ for(let k of [...levels15,...Object.keys(choices15)])$(k).value=k==="kelvin"?String(c[k]).replace(/^0[.]/,"."):String(c[k])
  for(let k of ['clip','beamsOn','pipes'])$(k).disabled=c.only
  enabled=v.enabled;loopMode=v.loopMode;sky=v.sky;index=v.index;angle=v.angle
  for(let b of $('weather').querySelectorAll('button'))b.classList.toggle('active',b.dataset.s===sky)
- $('straight').classList.toggle('active',!loopMode);$('loops').classList.toggle('active',loopMode)
+ five45=!loopMode&&v.five45===true;clear45=v.clear45===true;sync45()
  Array.from($('angles').children).forEach((b,i)=>b.classList.toggle('active',i===angle))
  $('lNum').textContent=c.shadeL+'%';$('rNum').textContent=c.shadeR+'%'
  if(($('pace32').getAttribute('aria-pressed')!=='false')!==(c.gentle32!==false))$('pace32').click();$('office29').value=valid(c.office29,100)?c.office29:85;$('tea29').value=valid(c.tea29,100)?c.tea29:65;lightLabels();showChips();updateView();$('ghost28').checked=c.ghost28!==false;pane(v.panel);go(v.mode);mix(c.slide)
@@ -1963,14 +2023,16 @@ shader(gl.FRAGMENT_SHADER,`#version 300 es
 precision highp float;
 in vec3 w,n,c;flat in int t;flat in int custom40;out vec4 pix;
 uniform sampler2D art,tv,screen,plate,signMap,layoutMap,mirrorMap;
-uniform vec2 secretary;uniform vec4 power;uniform vec4 extra;
+uniform float pattern45;uniform vec2 secretary;uniform vec4 power;uniform vec4 extra;
 float softBox(vec2 p,vec2 s,float r){return 1.-smoothstep(-.05,r,max(abs(p.x)-s.x,abs(p.y)-s.y));}
 float g(float v){return exp(-v*v);}
 void main(){
 float x=w.x,y=w.y,z=w.z;
 float day=power.x,mainL=power.y,work=power.z,belt=power.w;
-float k=min(abs(x-5.9),abs(x-8.85));
-float strip=g((k-.28)*2.6)*smoothstep(2.31,2.62,y)*(1.-smoothstep(0.,.38,max(3.15-z,z-9.66)));
+float k=min(abs(abs(x-5.9)-.276),abs(abs(x-8.85)-.261));
+if(pattern45>.5)k=min(k,abs(x-3.477));
+if(pattern45>1.5)k=min(k,min(abs(x-10.153),min(abs(z-3.526),abs(z-9.584))));
+float strip=g(k*2.6)*smoothstep(2.31,2.62,y)*(1.-smoothstep(0.,.38,max((pattern45>1.5?3.45:3.15)-z,z-9.66)));
 float transverse=g((z-2.674)*2.9)*smoothstep(2.3,2.62,y);
 float nat=.76*day/(1.+.235*z);
 nat*=1.-.5*extra.w*smoothstep(7.6,9.9,x)*(1.-smoothstep(2.,8.5,z));
@@ -1985,7 +2047,7 @@ float a=1.;
 if(t==1)clr=mix(vec3(.035,.085,.15),vec3(.79,.88,.92)+y*.05,day);
 if(t==2)clr=vec3(1.,.94,.79)*(.28+mainL);
 if(t==3){clr=mix(vec3(.26,.28,.3),vec3(.78,.84,.84),.56*mainL+.35*day);a=.8;}
-if(t==20){clr=c;a=abs(n.x)>.5?.085:.32;}
+if(t==20){clr=c;a=max(abs(n.x),abs(n.z))>.5?.085:.32;}
 if(t==4){clr=vec3(.68,.82,.84);a=.32;}
 if(t==5)clr=mix(vec3(.32,.35,.38),vec3(.81,.87,.87),.62*mainL+.33*day)*(.885+.065*y);
 if(t==6&&n.x>.8)clr=texture(art,vec2((7.91-z)/2.1,(2.1-y)/.7)).rgb*(.63+.54*extra.y);
@@ -2064,7 +2126,7 @@ let signData=new Uint8Array(512*200*4);signMask29.forEach((v,i)=>signData[i*4]=v
 texture('art',0,brushImage);texture('tv',1,o.slideTV?slideImage:null);texture('screen',2,homeScreen)
 let data=new Uint8Array(160000);for(let j=0;j<40000;j++)data[4*j]=parseInt(titleMask[j],16)*17
 texture('plate',3,{width:400,height:100,data})
-gl.uniform2f(loc('secretary'),o.office29,o.tea29);gl.uniform4f(loc('power'),o.sky==='night'?.035:o.sky==='cloud'?.64:.95,o.main,o.work,o.belt)
+gl.uniform1f(loc('pattern45'),o.loop?2:o.five45?1:0);gl.uniform2f(loc('secretary'),o.office29,o.tea29);gl.uniform4f(loc('power'),o.sky==='night'?.035:o.sky==='cloud'?.64:.95,o.main,o.work,o.belt)
 gl.uniform4f(loc('extra'),o.temp,o.spot,o.bookLight,+o.seal)
 function quad(v,n,c,t){for(let j of [0,1,2,0,2,3])list.push(...v[j],...n,...c,t)}
 texture('layoutMap',5,layout31);const mirrorTex=gl.createTexture();tex.push(mirrorTex);gl.activeTexture(gl.TEXTURE6);gl.bindTexture(gl.TEXTURE_2D,mirrorTex)
@@ -2318,7 +2380,7 @@ walkBtn40.id='walk40';walkBtn40.textContent='調色';$('quit27').before(walkBtn4
 const list40=document.createElement('select');list40.setAttribute('aria-label','畫面中的材質');$('range40').before(list40);list40.onchange=()=>{let i=list40.value;show40(+i,12,110,true);list40.hidden=false;list40.value=i}
 let saved40=true,targets40=[],gesture40=null,change40=false
 function store40(){
- try{localStorage.setItem('503-paint44',JSON.stringify(paint40));saved40=true}catch{saved40=false}
+ try{localStorage.setItem('503-paint45',JSON.stringify(paint40));saved40=true}catch{saved40=false}
  if($('tail40'))$('tail40').firstChild.textContent=saved40?'已存本機 · 可匯出':'請匯出方案保存'
 }
 function hide40(){if($('menu40'))$('menu40').hidden=true;choice40=0}
@@ -2334,7 +2396,7 @@ function remember40(){history40.push({...paint40});if(history40.length>40)histor
 function repaint40(){store40();update40();if(window.roamRefresh28)window.roamRefresh28();else schedule()}
 function set40(v,merge=false){
  if(!choice40||v!==null&&!valid40(v))return
- let keys=targets40[+$('range40').value]
+ let keys=targets40[+$('range40').value];if(keys?.some(k=>k>=18&&k<=27||meta40[k]?.kind==='channel'))keys=[...new Set([...keys,18,19,20,21,22,23,24,25,26,27])]
  if(!keys||!keys.some(i=>v===null?paint40[i]:paint40[i]!==v))return
  if(!merge||!change40)remember40()
  change40=merge
@@ -2355,7 +2417,7 @@ function scope40(k){
  for(let j of group){let a=meta40[j].row;for(let i of pool){let b=meta40[i].row;if(b&&[0,1,2].every(d=>Math.max(a[d],b[d])<=Math.min(a[d]+a[d+3],b[d]+b[d+3])+.035)){group.push(i);pool.delete(i)}}}
  }
  let sel=$('range40');sel.replaceChildren();targets40=[]
- function option(t,ids){sel.add(new Option(t,targets40.length));targets40.push(ids)}
+ function option(t,ids){sel.add(new Option(t,targets40.length));targets40.push(ids)};if(k>=18&&k<=27||m.kind==='channel'){option('主區樑面與所有間接燈槽',[k]);return}
  if(group.length>1)option(m.kind==='floor'?'本區地毯':m.kind==='slat'?'本區格柵':'這件物件的同材質',group)
  option('只改點選部位',[k])
  if(same.length>1&&same.length!==group.length)option('全室同類材質',same)
